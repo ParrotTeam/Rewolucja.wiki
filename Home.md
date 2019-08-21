@@ -1,0 +1,1 @@
+# Wyjasnienia skrotow wystepujacych w kodzie
