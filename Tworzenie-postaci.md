@@ -1,4 +1,3 @@
-# Tworzenie postaci
 
 ## Klasa player 
 Klasa player zawiera wszystkie wartosci, atrybuty i funkcje dotyczace stworzenia i zarzadzania postacia
